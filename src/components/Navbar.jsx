@@ -1,36 +1,46 @@
 import Container from 'react-bootstrap/Container';
 import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
+import NavDropdown from 'react-bootstrap/NavDropdown';
 import { Link } from 'react-router-dom';
 
 function AppNavbar() {
   return (
-    <Navbar expand="lg" className="bg-body-tertiary" data-bs-theme="dark">
+    <Navbar expand="lg" bg="dark" data-bs-theme="dark" sticky="top">
       <Container>
-        {/* Marca / Logo que lleva a Inicio */}
-        <Navbar.Brand as={Link} to="/">
-          <img
-            src="/img/logo.svg"
-            width="30"
-            height="30"
-            className="d-inline-block align-top me-2"
-            alt="Logo"
-          />
-          Mi Sitio
+        <Navbar.Brand as={Link} to="/" className="fw-bold">
+          🎮 PixelVault Store
         </Navbar.Brand>
 
-        {/* Botón hamburguesa para pantallas pequeñas */}
-        <Navbar.Toggle aria-controls="basic-navbar-nav" />
+        <Navbar.Toggle aria-controls="game-store-nav" />
 
-        {/* Enlaces de navegación */}
-        <Navbar.Collapse id="basic-navbar-nav">
+        <Navbar.Collapse id="game-store-nav">
           <Nav className="me-auto">
             <Nav.Link as={Link} to="/">Inicio</Nav.Link>
-            <Nav.Link as={Link} to="/about">Acerca de</Nav.Link>
-            <Nav.Link as={Link} to="/contacto">Contacto</Nav.Link>
-            <Nav.Link as={Link} to="/ofertas">Ofertas</Nav.Link>
-            <Nav.Link as={Link} to="/productos">Productos</Nav.Link>
-            <Nav.Link as={Link} to="/galeria">Galería</Nav.Link>
+            <Nav.Link as={Link} to="/biblioteca">Biblioteca</Nav.Link>
+
+            <NavDropdown title="Plataformas" id="nav-plataformas">
+              <NavDropdown.Item as={Link} to="/plataformas/pc">PC</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to="/plataformas/playstation">PlayStation</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to="/plataformas/xbox">Xbox</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to="/plataformas/nintendo">Nintendo</NavDropdown.Item>
+            </NavDropdown>
+
+            <NavDropdown title="Géneros" id="nav-generos">
+              <NavDropdown.Item as={Link} to="/generos/accion">Acción</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to="/generos/rpg">RPG</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to="/generos/deportes">Deportes</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to="/generos/terror">Terror</NavDropdown.Item>
+            </NavDropdown>
+
+            <Nav.Link as={Link} to="/accesorios">Accesorios</Nav.Link>
+
+            <NavDropdown title="Comunidad" id="nav-comunidad">
+              <NavDropdown.Item as={Link} to="/comunidad/foro">Foro</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to="/comunidad/eventos">Eventos</NavDropdown.Item>
+            </NavDropdown>
+
+            <Nav.Link as={Link} to="/perfil">Perfil</Nav.Link>
           </Nav>
         </Navbar.Collapse>
       </Container>

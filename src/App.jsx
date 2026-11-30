@@ -1,166 +1,53 @@
-/*import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
-
-function App() {
-  const [count, setCount] = useState(0)
-
-  return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
-}*/
-
-/*function Saludo({ nombre, edad }) {
-  return (
-<h1>Hola, me llamo {nombre} y tengo {edad} años</h1>
-  );
-}
- 
-function App() {
-  return (
-<div>
-<Saludo nombre="Ana" edad={25} />
-<Saludo nombre="Luis" edad={30} />
-<Saludo nombre="María" edad={22} />
-</div>
-  );
-}
- 
-export default App*/
-
 import { Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
-import Home from './pages/Home';
-import About from './pages/About';
-import Contacto from './pages/Contacto';
-import Ofertas from './pages/Ofertas';
-import Productos from './pages/Productos';
-import Galeria from './pages/Galeria';
+
+import Inicio from './pages/1inicio';
+import Biblioteca from './pages/2Biblioteca';
+
+import PlataformaPC from './pages/3.1PlataformaPC';
+import PlataformaPS from './pages/3.2PlataformaPS';
+import PlataformaXbox from './pages/3.3PlataformaXbox';
+import PlataformaNintendo from './pages/3.4PlataformaNintendo';
+
+import GeneroAccion from './pages/4.1GeneroAccion';
+import GeneroRPG from './pages/4.2GeneroRPG';
+import GeneroDeportes from './pages/4.3GeneroDeportes';
+import GeneroTerror from './pages/4.4GeneroTerror';
+
+import Perfil from './pages/5Perfil(login)';
+import ComunidadForo from './pages/6.1ComunidadForo';
+import ComunidadEventos from './pages/6.2ComunidadEventos';
+import Accesorios from './pages/7Accesorios';
 
 function App() {
   return (
     <>
       <Navbar />
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/contacto" element={<Contacto />} />
-        <Route path="/ofertas" element={<Ofertas />} />
-        <Route path="/productos" element={<Productos />} />
-        <Route path="/galeria" element={<Galeria />} />
+        {/* 1. Inicio y Biblioteca */}
+        <Route path="/" element={<Inicio />} />
+        <Route path="/biblioteca" element={<Biblioteca />} />
+
+        {/* 2. Tienda -> Plataformas (4) */}
+        <Route path="/plataformas/pc" element={<PlataformaPC />} />
+        <Route path="/plataformas/playstation" element={<PlataformaPS />} />
+        <Route path="/plataformas/xbox" element={<PlataformaXbox />} />
+        <Route path="/plataformas/nintendo" element={<PlataformaNintendo />} />
+
+        {/* 3. Tienda -> Géneros (4) */}
+        <Route path="/generos/accion" element={<GeneroAccion />} />
+        <Route path="/generos/rpg" element={<GeneroRPG />} />
+        <Route path="/generos/deportes" element={<GeneroDeportes />} />
+        <Route path="/generos/terror" element={<GeneroTerror />} />
+
+        {/* 4. Perfil, Comunidad (2) y Accesorios (1) */}
+        <Route path="/perfil" element={<Perfil />} />
+        <Route path="/comunidad/foro" element={<ComunidadForo />} />
+        <Route path="/comunidad/eventos" element={<ComunidadEventos />} />
+        <Route path="/accesorios" element={<Accesorios />} />
       </Routes>
     </>
   );
 }
 
 export default App;
-
