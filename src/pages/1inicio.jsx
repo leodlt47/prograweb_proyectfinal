@@ -11,7 +11,7 @@ const JUEGOS_BIBLIOTECA = [
     horas: 84,
     progreso: 100,
     estado: 'Completado',
-    portada: 'https://picsum.photos/160/100?random=201',
+    portada: 'https://i.pinimg.com/1200x/2e/0b/dd/2e0bdd2a5ade81c7bbf84c0372f8ce66.jpg',
   },
   {
     id: 2,
@@ -20,7 +20,7 @@ const JUEGOS_BIBLIOTECA = [
     horas: 32,
     progreso: 65,
     estado: 'Jugando',
-    portada: 'https://picsum.photos/160/100?random=202',
+    portada: 'https://i.pinimg.com/736x/81/b5/17/81b5173d54c13aeacc13a77a3ccb5612.jpg',
   },
   {
     id: 3,
@@ -29,7 +29,7 @@ const JUEGOS_BIBLIOTECA = [
     horas: 19,
     progreso: 40,
     estado: 'Jugando',
-    portada: 'https://picsum.photos/160/100?random=203',
+    portada: 'https://i.pinimg.com/1200x/7f/93/80/7f9380b7e030851d4edbce9c51c49af8.jpg',
   },
   {
     id: 4,
@@ -38,7 +38,7 @@ const JUEGOS_BIBLIOTECA = [
     horas: 110,
     progreso: 100,
     estado: 'Completado',
-    portada: 'https://picsum.photos/160/100?random=204',
+    portada: 'https://i.pinimg.com/1200x/91/a8/62/91a8626adf47815328cc9d82b6e3de3a.jpg',
   },
 ];
 
