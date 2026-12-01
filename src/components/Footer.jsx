@@ -1,41 +1,41 @@
-import Container from 'react-bootstrap/Container';
-import Nav from 'react-bootstrap/Nav';
-import Navbar from 'react-bootstrap/Navbar';
+import { Container, Row, Col } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 
-function AppNavbar() {
-  return (
-    <Navbar expand="lg" className="bg-body-tertiary" data-bs-theme="dark">
-      <Container>
-        {/* Marca / Logo que lleva a Inicio */}
-        <Navbar.Brand as={Link} to="/">
-          <img
-            src="/img/logo.svg"
-            width="30"
-            height="30"
-            className="d-inline-block align-top me-2"
-            alt="Logo"
-          />
-          Mi Sitio
-        </Navbar.Brand>
-
-        {/* Botón hamburguesa para pantallas pequeñas */}
-        <Navbar.Toggle aria-controls="basic-navbar-nav" />
-
-        {/* Enlaces de navegación */}
-        <Navbar.Collapse id="basic-navbar-nav">
-          <Nav className="me-auto">
-            <Nav.Link as={Link} to="/">Inicio</Nav.Link>
-            <Nav.Link as={Link} to="/about">Acerca de</Nav.Link>
-            <Nav.Link as={Link} to="/contacto">Contacto</Nav.Link>
-            <Nav.Link as={Link} to="/ofertas">Ofertas</Nav.Link>
-            <Nav.Link as={Link} to="/productos">Productos</Nav.Link>
-            <Nav.Link as={Link} to="/galeria">Galería</Nav.Link>
-          </Nav>
-        </Navbar.Collapse>
-      </Container>
-    </Navbar>
-  );
+function Footer() {
+	return (
+		<footer className="bg-dark text-light mt-5 py-4">
+			<Container>
+				<Row className="gy-3">
+					<Col md={6}>
+						<h5>PixelVault Store</h5>
+						<p className="mb-0">
+							Tu espacio para descubrir videojuegos, plataformas y accesorios.
+						</p>
+					</Col>
+					<Col md={3}>
+						<h6>Explorar</h6>
+						<ul className="list-unstyled">
+							<li><Link className="text-light text-decoration-none" to="/">Inicio</Link></li>
+							<li><Link className="text-light text-decoration-none" to="/biblioteca">Biblioteca</Link></li>
+							<li><Link className="text-light text-decoration-none" to="/plataformas/pc">Juegos de PC</Link></li>
+						</ul>
+					</Col>
+					<Col md={3}>
+						<h6>Comunidad</h6>
+						<ul className="list-unstyled">
+							<li><Link className="text-light text-decoration-none" to="/comunidad/foro">Foro</Link></li>
+							<li><Link className="text-light text-decoration-none" to="/comunidad/eventos">Eventos</Link></li>
+							<li><Link className="text-light text-decoration-none" to="/comunidad/accesorios">Accesorios</Link></li>
+						</ul>
+					</Col>
+				</Row>
+				<hr className="border-secondary" />
+				<p className="text-center mb-0">
+					© 2026 PixelVault Store. Todos los derechos reservados.
+				</p>
+			</Container>
+		</footer>
+	);
 }
 
-export default AppNavbar;
+export default Footer;
