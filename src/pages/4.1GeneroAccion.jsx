@@ -50,7 +50,7 @@ const JUEGOS_ACCION = [
 		precio: 69.99,
 		genero: 'Acción / Mundo abierto',
 		ritmos: 'Mundo abierto · Crimen',
-		imagen: 'https://www.rockstargames.com/VI/media',
+		imagen: 'https://generacionxbox.com/wp-content/uploads/2026/06/rockstar-publica-la-portada-oficial-de-gta-6-y-ya-puedes-descargarla-en-4k-para-usarla-como-fondo-scaled.jpg',
 		descripcion: 'Explora Leonida y Vice City en una aventura de mundo abierto protagonizada por Jason y Lucia, involucrados en una peligrosa conspiración.'
 	},
 	{
@@ -60,7 +60,7 @@ const JUEGOS_ACCION = [
 		precio: 19.99,
 		genero: 'Shooter / Acción',
 		ritmos: 'Multijugador · Cooperativo',
-		imagen: 'https://eaassets-a.akamaihd.net/eahelp/manuals/pvz-garden-warfare-2-manual_Sony%20PlayStation%204_na.pdf',
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3gmXWwXWv736yEHI_2ngO8pOsmQGHxb4J07fLhfLhT2JzA_3r9hk_cNp0&s=10',
 		descripcion: 'Participa en divertidas batallas entre plantas y zombis utilizando diferentes personajes, habilidades y modos de juego.'
 	},
 	{

@@ -20,7 +20,7 @@ const JUEGOS_DEPORTES = [
 		deporte: 'Baloncesto',
 		modos: 'Mi Carrera · Parque · Liga',
 		precio: 69.99,
-		imagen: 'https://i.pinimg.com/1200x/bd/29/90/bd2990f708747c64458876afb5fc4b12.jpg',
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUt1gWMKeQpo_OWWneLQqU1ZlS-i2KmlSek3_HVF_gcDahzQv4auyxt-oM&s=10',
 		descripcion: 'Vive la experiencia del baloncesto con partidos, equipos y jugadores. Compite en Mi Carrera, Parque y otros modos.'
 	},
 	{
@@ -30,7 +30,7 @@ const JUEGOS_DEPORTES = [
 		deporte: 'Automovilismo',
 		modos: 'Campeonato · Contrarreloj · Multijugador',
 		precio: 59.99,
-		imagen: 'https://i.pinimg.com/736x/30/55/82/3055829a42b853c1394172f3bd37c8ea.jpg',
+		imagen: 'https://i.ytimg.com/vi_webp/nPjl7CNtXwo/maxresdefault.webp',
 		descripcion: 'Compite en la temporada de Fórmula 1, conduce monoplazas y participa en campeonatos, contrarrelojes y carreras multijugador.'
 	},
 	{
@@ -40,7 +40,7 @@ const JUEGOS_DEPORTES = [
 		deporte: 'Tenis',
 		modos: 'Grand Slam · Exhibición · Online',
 		precio: 49.99,
-		imagen: 'https://i.pinimg.com/236x/bb/a0/09/bba009cd8733acbaf3c4cc955f21600a.jpg',
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrn8-XC31lBWvDp1R23NF5Bglftf3Iu0VyYJOPRByWtg&s=10',
 		descripcion: 'Disfruta del tenis profesional, participa en torneos importantes y demuestra tus habilidades en partidas individuales y online.'
 	}
 ];

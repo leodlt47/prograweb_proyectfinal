@@ -11,7 +11,7 @@ const JUEGOS_NINTENDO = [
 		jugadores: '1 - 4 jugadores',
 		estilo: 'Modo TV / Portátil / Semiportátil',
 		precio: 59.99,
-		imagen: 'https://i.pinimg.com/1200x/4b/e2/31/4be231db0241349f1f9ad5554e9928f7.jpg',
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUZBNuHN28zowgTdW_9XzFfDbxOA3AxMALHt5kI4q9Z8HqM0vhBm3lXYA&s=10',
 		descripcion: 'Acompaña a Mario y sus amigos en una aventura de plataformas llena de sorpresas, transformaciones y nuevos desafíos.'
 	},
 	{
@@ -21,7 +21,7 @@ const JUEGOS_NINTENDO = [
 		jugadores: '1 jugador',
 		estilo: '60 FPS · Controles de movimiento',
 		precio: 39.99,
-		imagen: 'https://i.pinimg.com/736x/b7/73/a6/b773a632fd8fd3709b5bf5c942c52658.jpg',
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZUoLFroqm4Yfzz5crGFxg3REX8-atdKJWH-aQ9pQFMBWQoDT98PYZf6o&s=10',
 		descripcion: 'Explora el misterioso planeta Tallon IV como Samus Aran en una aventura de exploración, combate y ciencia ficción.'
 	},
 	{
@@ -31,7 +31,7 @@ const JUEGOS_NINTENDO = [
 		jugadores: '1 - 8 jugadores',
 		estilo: 'Multijugador local y en línea',
 		precio: 59.99,
-		imagen: 'https://i.pinimg.com/1200x/1f/21/e9/1f21e98b78d0a669386f25889c84f99d.jpg',
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpR916CzO3MgsCFVn5SICENQdubBE4u9CPX0-P1LGX1lkSOz2Z7MtOpG0&s=10',
 		descripcion: 'Construye y personaliza tu propia isla, conoce a sus habitantes, pesca, decora y disfruta de una vida tranquila.'
 	},
 	{
@@ -41,7 +41,7 @@ const JUEGOS_NINTENDO = [
 		jugadores: '1 - 8 jugadores',
 		estilo: 'Batallas territoriales 4v4',
 		precio: 59.99,
-		imagen: 'https://i.pinimg.com/1200x/27/27/0a/27270af6887806419bc7a7c58e8f3da4.jpg',
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBkun2TiMg4qAmOmkbW55oUbCoIsmY3rZ2jdCaJ-8py-vshLupQnjw1bQ&s=10',
 		descripcion: 'Participa en combates de tinta, personaliza tu personaje y compite en diferentes modos multijugador.'
 	},
 	{
@@ -51,7 +51,7 @@ const JUEGOS_NINTENDO = [
 		jugadores: '1 - 8 jugadores',
 		estilo: 'Multijugador local y en línea',
 		precio: 59.99,
-		imagen: 'https://images.igdb.com/igdb/image/upload/t_cover_big/co1rgi.jpg',
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3axCplfA3dGjXi5tHjb7wRqvwLDj75yYgyWOgN190JsJoLBQ1NT49D3M&s=10',
 		descripcion: 'Enfréntate a personajes de diferentes franquicias de videojuegos en combates llenos de acción.'
 	}
 ];

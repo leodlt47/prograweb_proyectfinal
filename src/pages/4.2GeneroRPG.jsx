@@ -11,7 +11,7 @@ const JUEGOS_RPG = [
 		duracion: '100+ horas',
 		precio: 59.99,
 		enfoque: 'Historia social y mazmorras',
-		imagen: 'https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7h.jpg',
+		imagen: 'https://i.blogs.es/a2f15a/p5r_1920_1200/1366_2000.jpeg',
 		descripcion: 'Vive una aventura como estudiante y líder de los Ladrones Fantasma, explorando mazmorras y cambiando el corazón de las personas.'
 	},
 	{
@@ -22,7 +22,7 @@ const JUEGOS_RPG = [
 		duracion: '60 - 90 horas',
 		precio: 49.99,
 		enfoque: 'Ciudad abierta e implantes',
-		imagen: 'https://images.igdb.com/igdb/image/upload/t_cover_big/co2mvt.jpg',
+		imagen: 'https://i.blogs.es/29a8b9/cp77-kv-en-1-/1366_2000.jpeg',
 		descripcion: 'Explora Night City, personaliza a V y toma decisiones en una historia de ciencia ficción llena de tecnología y conflictos.'
 	},
 	{
@@ -33,7 +33,7 @@ const JUEGOS_RPG = [
 		duracion: '40 - 65 horas',
 		precio: 49.99,
 		enfoque: 'Escuadrón y materias',
-		imagen: 'https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg',
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1oMnReaOfbTKR3H7xPqtL4-PkOvc_NXS0TCqmsLy4-rF26D_UkO9MqjI&s=10',
 		descripcion: 'Acompaña a Cloud Strife y sus aliados en una aventura épica ambientada en la ciudad de Midgar.'
 	},
 	{
@@ -44,7 +44,7 @@ const JUEGOS_RPG = [
 		duracion: '30 - 40 horas',
 		precio: 34.99,
 		enfoque: 'Aventura retro y sincronía',
-		imagen: 'https://images.igdb.com/igdb/image/upload/t_cover_big/co5s5j.jpg',
+		imagen: 'https://eljugonsolitario.com/wp-content/uploads/2023/10/portada-sea-of-stars.jpg',
 		descripcion: 'Disfruta de un RPG inspirado en los clásicos, con combates por turnos, exploración y una historia fantástica.'
 	}
 ];

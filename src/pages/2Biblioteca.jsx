@@ -12,7 +12,7 @@ const JUEGOS_BIBLIOTECA = [
 		genero: 'RPG / Aventura',
 		precio: 39.99,
 		descripcion: 'Acompaña a Geralt de Rivia en una aventura de mundo abierto llena de monstruos, misiones y decisiones.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/292030/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoJ9k5IAPHu_0ADisPohtEpfXUMJHDvMXroe6B46YNZPw4_GYYI_nVv84H&s=10'
 	},
 	{
 		id: 2,
@@ -60,7 +60,7 @@ const JUEGOS_BIBLIOTECA = [
 		genero: 'Acción / Shooter / Terror',
 		precio: 9.99,
 		descripcion: 'Sobrevive a hordas de infectados junto a tus compañeros en una intensa aventura cooperativa.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/550/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpLgJa9UnhIHkEq1Mq6q752SAJSgJBAiP75IuOamoB9Q&s'
 	},
 	{
 		id: 6,
@@ -72,7 +72,7 @@ const JUEGOS_BIBLIOTECA = [
 		genero: 'Acción / Shooter',
 		precio: 19.99,
 		descripcion: 'Participa en divertidas batallas multijugador entre plantas y zombis, utilizando personajes y habilidades únicas.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/1922560/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3gmXWwXWv736yEHI_2ngO8pOsmQGHxb4J07fLhfLhT2JzA_3r9hk_cNp0&s=10'
 	},
 	{
 		id: 7,

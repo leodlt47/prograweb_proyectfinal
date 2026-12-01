@@ -10,7 +10,7 @@ const XBOX_SERIES = [
 		genero: 'Acción / FPS',
 		modo: 'Campaña y multijugador · Smart Delivery',
 		precio: 59.99,
-		imagen: 'https://images.igdb.com/igdb/image/upload/t_cover_big/co1tmu.jpg',
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWDj5gEbA_l3dz6cwYIoVFQ3JVgl8qn2TOknvwhzL0Og&s=10',
 		descripcion: 'Continúa la historia del Jefe Maestro en una aventura de ciencia ficción con combates intensos, exploración y multijugador.'
 	},
 	{
@@ -19,7 +19,7 @@ const XBOX_SERIES = [
 		genero: 'RPG / Ciencia ficción',
 		modo: 'Xbox Series X|S · Exploración espacial',
 		precio: 69.99,
-		imagen: 'https://images.igdb.com/igdb/image/upload/t_cover_big/co4hk8.jpg',
+		imagen: 'https://www.chicasgamers.com/wp-content/uploads/2026/05/portada_resultado-1.webp',
 		descripcion: 'Explora un enorme universo, descubre planetas, personaliza tu nave y construye tu propia aventura espacial.'
 	},
 	{
@@ -28,7 +28,7 @@ const XBOX_SERIES = [
 		genero: 'Acción / Shooter',
 		modo: 'Optimizado para Xbox Series X|S',
 		precio: 29.99,
-		imagen: 'https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg',
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPvP5qnawcpD1PfK4Y0ls1h2yWUz7ccNWiDfaVU7-6qwlMADhDoGY571E&s=10',
 		descripcion: 'Enfréntate a una nueva amenaza en una campaña llena de acción, combates cooperativos y modos multijugador.'
 	}
 ];

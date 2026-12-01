@@ -51,7 +51,7 @@ const JUEGOS_TERROR = [
 		tension: 'Alta',
 		estilo: 'Terror · Supervivencia · Animatrónicos',
 		precio: 4.99,
-		imagen: 'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/319510/header.jpg',
+		imagen: 'https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/9/95/FiveNightsAtFreddys.png/revision/latest?cb=20250910131630&path-prefix=es',
 		descripcion: 'Trabaja como guardia nocturno en una pizzería donde los animatrónicos cobran vida. Vigila las cámaras y administra la energía para sobrevivir hasta el amanecer.'
 	},
 	{

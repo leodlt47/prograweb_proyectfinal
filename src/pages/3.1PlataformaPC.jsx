@@ -6,14 +6,14 @@ import { useCarrito } from '../components/CarritoContext';
 const JUEGOS_PC = [
 	{
 		id: 1,
-		nombre: 'Counter-Strike 2 Prime Pack',
+		nombre: 'Counter-Strike 2',
 		genero: 'Shooter Competitivo',
 		precio: 14.99,
 		ram: '16 GB',
 		almacenamiento: '85 GB SSD',
 		procesador: 'Intel Core i5',
 		descripcion: 'Compite en enfrentamientos tácticos por equipos. Domina los mapas y mejora tu puntería.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/730/library_hero.jpg'
+		imagen: 'https://gaming-cdn.com/images/products/9459/orig/counter-strike-2-pc-mac-juego-steam-cover.jpg?v=1742208833'
 	},
 	{
 		id: 2,
@@ -24,7 +24,7 @@ const JUEGOS_PC = [
 		almacenamiento: '150 GB SSD',
 		procesador: 'Intel Core i5',
 		descripcion: 'Vive una aventura de rol donde tus decisiones cambian la historia y el destino de tus personajes.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwv0Qun2_amiBFUZqBCG2RQ-CTV_SfZ0L12sG5U0QW8n0sjadWDOlwQFMl&s=10'
 	},
 	{
 		id: 3,
@@ -35,7 +35,7 @@ const JUEGOS_PC = [
 		almacenamiento: '90 GB',
 		procesador: 'Intel Core i5',
 		descripcion: 'Construye civilizaciones, administra recursos y dirige ejércitos en batallas históricas.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/1466860/library_hero.jpg'
+		imagen: 'https://static.ageofempires.com/aoe/wp-content/uploads/2021/10/Gold_Blog_Banner_2-1080x608.png'
 	},
 	{
 		id: 4,
@@ -46,7 +46,7 @@ const JUEGOS_PC = [
 		almacenamiento: '500 MB',
 		procesador: 'Dual Core 3.0 GHz',
 		descripcion: 'Explora mundos, construye refugios, fabrica herramientas y combate criaturas.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/105600/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk92393VGLoA7hNPSLgMYKv0GQ-8iEfUDIRoIeTCvEl5X_lgQ5_Q1Oy8jz&s=10'
 	},
 	{
 		id: 5,
@@ -57,7 +57,7 @@ const JUEGOS_PC = [
 		almacenamiento: '2 GB',
 		procesador: 'Intel Core i3',
 		descripcion: 'Explora mundos infinitos, construye estructuras y sobrevive utilizando los recursos que encuentres.',
-		imagen: 'https://images.igdb.com/igdb/image/upload/t_1080p/co49x5.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrTcknlWr2Rf-OZt6VmEqUGyEljQ1PzwDvt-2ir69-3LjCLfaFxqTtBOA&s=10'
 	},
 	{
 		id: 6,
@@ -68,7 +68,7 @@ const JUEGOS_PC = [
 		almacenamiento: '13 GB',
 		procesador: 'Pentium 4 3.0 GHz',
 		descripcion: 'Sobrevive a hordas de infectados junto a tus compañeros en una intensa aventura cooperativa.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/550/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpLgJa9UnhIHkEq1Mq6q752SAJSgJBAiP75IuOamoB9Q&s'
 	},
 	{
 		id: 7,
@@ -79,7 +79,7 @@ const JUEGOS_PC = [
 		almacenamiento: '30 GB',
 		procesador: 'Intel Core i3',
 		descripcion: 'Dirige ejércitos, desarrolla tu economía y descubre una historia épica en el universo de Warcraft.',
-		imagen: 'https://images.igdb.com/igdb/image/upload/t_1080p/co1wyy.jpg'
+		imagen: 'https://i.blogs.es/juegos/2647/warcraft_iii_reign_of_chaos/fotos/noticias/warcraft_iii_reign_of_chaos-3960289.jpg'
 	},
 	{
 		id: 8,
@@ -90,7 +90,7 @@ const JUEGOS_PC = [
 		almacenamiento: '150 GB',
 		procesador: 'Intel Core i5',
 		descripcion: 'Acompaña a Arthur Morgan y la banda de Van der Linde en una aventura de mundo abierto ambientada en el viejo oeste.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_hero.jpg'
+		imagen: 'https://cdn1.epicgames.com/b30b6d1b4dfd4dcc93b5490be5e094e5/offer/RDR2476298253_Epic_Games_Wishlist_RDR2_2560x1440_V01-2560x1440-2a9ebe1f7ee202102555be202d5632ec.jpg'
 	},
 	{
 		id: 9,
@@ -101,7 +101,7 @@ const JUEGOS_PC = [
 		almacenamiento: '40 GB',
 		procesador: 'Intel Core i5',
 		descripcion: 'Participa en divertidas batallas entre plantas y zombis con personajes, habilidades y modos multijugador.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/1922560/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3gmXWwXWv736yEHI_2ngO8pOsmQGHxb4J07fLhfLhT2JzA_3r9hk_cNp0&s=10'
 	},
 	{
 		id: 10,
@@ -112,7 +112,7 @@ const JUEGOS_PC = [
 		almacenamiento: '125 GB o más',
 		procesador: 'Intel Core i5',
 		descripcion: 'Entra en un campo de batalla multijugador de gran escala y lucha por ser el último equipo en pie.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/1962663/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwAehmcV6l7r72fHZ7pOc8zEc3kalGrrCVbM1_Fn6Dt-kQwvTtTwce4gMo&s=10'
 	},
 	{
 		id: 11,
@@ -123,7 +123,7 @@ const JUEGOS_PC = [
 		almacenamiento: '20 GB',
 		procesador: 'Intel Core i5',
 		descripcion: 'Explora una fábrica de juguetes abandonada, resuelve acertijos y escapa de criaturas aterradoras.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/1721470/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlrivVc1e2ei1QLRLN8kOf6pQq3PcGk_QcEyhdUuCtokqWaLO3LaI808wZ&s=10'
 	}
 ];
 

@@ -11,7 +11,7 @@ const JUEGOS_PS = [
 		precio: 69.99,
 		caracteristica: 'Gráficos 4K, Ray Tracing y DualSense',
 		descripcion: 'Controla a Peter Parker y Miles Morales mientras protegen Nueva York de nuevas amenazas.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/2651280/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3HOTYopLsQiUfBGC06BnFH2jQl46q6l_liQCkxsFTWIFD3EAJMLytFUOW&s=10'
 	},
 	{
 		id: 'ps2',
@@ -21,7 +21,7 @@ const JUEGOS_PS = [
 		precio: 49.99,
 		caracteristica: 'Mundo abierto y combate samurái',
 		descripcion: 'Explora la isla de Tsushima y conviértete en Jin Sakai para defender tu hogar de la invasión mongola.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/2215430/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8uwB17mTgW2JO_lVu5gfABLO9pXeLCN2yeK24nC5Xgg&s=10'
 	},
 	{
 		id: 'ps3',
@@ -31,7 +31,7 @@ const JUEGOS_PS = [
 		precio: 39.99,
 		caracteristica: 'Mundo abierto y criaturas mecánicas',
 		descripcion: 'Acompaña a Aloy en una aventura por territorios desconocidos para descubrir el origen de una nueva amenaza.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/2420110/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1sXxtz4JAANLhCkChIEGSQKKtNTNzpkRUWDkX6u7jbXUu83LGxnFoIzs&s=10'
 	},
 	{
 		id: 'ps4',
@@ -41,7 +41,7 @@ const JUEGOS_PS = [
 		precio: 44.99,
 		caracteristica: 'SSD de alta velocidad y gráficos 4K',
 		descripcion: 'Viaja entre dimensiones junto a Ratchet y Clank en una aventura llena de acción y personajes nuevos.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/1895880/library_hero.jpg'
+		imagen: 'https://cdn1.epicgames.com/offer/046aeb7098b94ac3961dad6c5dbe68c0/EGS_RatchetClankRiftApart_InsomniacGames_S1_2560x1440-aea43afcad407b14673456322e63a01b'
 	},
 	{
 		id: 'ps5',
@@ -51,7 +51,7 @@ const JUEGOS_PS = [
 		precio: 59.99,
 		caracteristica: 'Más de 400 vehículos y carreras',
 		descripcion: 'Disfruta de una experiencia de conducción realista con una amplia colección de vehículos y circuitos.',
-		imagen: 'https://thumb.wikimedia.org/wikipedia/en/thumb/1/14/Gran_Turismo_7_cover_art.jpg/250px-Gran_Turismo_7_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail'
+		imagen: 'https://noticias.coches.com/wp-content/uploads/2021/09/gran-turismo-7-portada.jpg'
 	},
 	{
 		id: 'ps6',
@@ -61,7 +61,7 @@ const JUEGOS_PS = [
 		precio: 19.99,
 		caracteristica: 'Construcción y exploración',
 		descripcion: 'Construye, explora y sobrevive en mundos generados de manera infinita. Juega solo o con amigos.',
-		imagen: 'https://images.igdb.com/igdb/image/upload/t_1080p/co49x5.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYHuckslnlM-HxxjNMclPSPk5V1z4AYFcSVyR9x4CXw_zMiKE0eqBnhNts&s=10'
 	},
 	{
 		id: 'ps7',
@@ -71,7 +71,7 @@ const JUEGOS_PS = [
 		precio: 59.99,
 		caracteristica: 'Mundo abierto y modo historia',
 		descripcion: 'Vive la historia de Arthur Morgan y la banda de Van der Linde en el final de la era del viejo oeste.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_hero.jpg'
+		imagen: 'https://cdn1.epicgames.com/b30b6d1b4dfd4dcc93b5490be5e094e5/offer/RDR2476298253_Epic_Games_Wishlist_RDR2_2560x1440_V01-2560x1440-2a9ebe1f7ee202102555be202d5632ec.jpg'
 	},
 	{
 		id: 'ps8',
@@ -81,7 +81,7 @@ const JUEGOS_PS = [
 		precio: 69.99,
 		caracteristica: 'Vice City y el estado de Leonida',
 		descripcion: 'Acompaña a Jason y Lucía en una aventura criminal de mundo abierto ambientada en Leonida.',
-		imagen: 'https://i.3djuegos.com/juegos/16751/grand_theft_auto_vi/fotos/ficha/grand_theft_auto_vi-5959272.jpg'
+		imagen: 'https://generacionxbox.com/wp-content/uploads/2026/06/rockstar-publica-la-portada-oficial-de-gta-6-y-ya-puedes-descargarla-en-4k-para-usarla-como-fondo-scaled.jpg'
 	},
 	{
 		id: 'ps9',
@@ -91,7 +91,7 @@ const JUEGOS_PS = [
 		precio: 19.99,
 		caracteristica: 'Multijugador y batallas por equipos',
 		descripcion: 'Elige tu bando y participa en divertidas batallas entre plantas y zombis con diferentes personajes y habilidades.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/1922560/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3gmXWwXWv736yEHI_2ngO8pOsmQGHxb4J07fLhfLhT2JzA_3r9hk_cNp0&s=10'
 	},
 	{
 		id: 'ps10',
@@ -101,7 +101,7 @@ const JUEGOS_PS = [
 		precio: 0,
 		caracteristica: 'Combate multijugador online',
 		descripcion: 'Entra en intensos enfrentamientos de combate y trabaja con tu equipo para conseguir la victoria.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/1962663/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwAehmcV6l7r72fHZ7pOc8zEc3kalGrrCVbM1_Fn6Dt-kQwvTtTwce4gMo&s=10'
 	},
 	{
 		id: 'ps11',
@@ -111,7 +111,7 @@ const JUEGOS_PS = [
 		precio: 4.99,
 		caracteristica: 'Exploración y resolución de acertijos',
 		descripcion: 'Explora una fábrica de juguetes abandonada, utiliza el GrabPack y escapa de las criaturas que te persiguen.',
-		imagen: 'https://cdn.cloudflare.steamstatic.com/steam/apps/1721470/library_hero.jpg'
+		imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlrivVc1e2ei1QLRLN8kOf6pQq3PcGk_QcEyhdUuCtokqWaLO3LaI808wZ&s=10'
 	}
 ];
 
