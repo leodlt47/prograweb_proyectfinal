@@ -3,11 +3,51 @@ import Badge from 'react-bootstrap/Badge';
 import Button from 'react-bootstrap/Button';
 
 const JUEGOS_PS = [
-  { id: 1, titulo: 'Marvel’s Spider-Man 2', consola: 'PS5', funciones: 'DualSense Háptico · Ray Tracing', precio: '$69.99', stock: 'Disponible' },
-  { id: 2, titulo: 'Ghost of Tsushima Director’s Cut', consola: 'PS5 / PS4', funciones: '60 FPS · Audio 3D', precio: '$49.99', stock: 'Disponible' },
-  { id: 3, titulo: 'Horizon Forbidden West', consola: 'PS5 / PS4', funciones: 'Gatillos Adaptativos · 4K', precio: '$39.99', stock: 'Oferta' },
-  { id: 4, titulo: 'Ratchet & Clank: Una Dimensión Aparte', consola: 'PS5', funciones: 'Carga Instantánea SSD', precio: '$44.99', stock: 'Disponible' },
-  { id: 5, titulo: 'Gran Turismo 7', consola: 'PS5 / PS4', funciones: 'Soporte VR2 · 120 Hz', precio: '$59.99', stock: 'Top PS' },
+  {
+    id: 1,
+    titulo: 'Marvel’s Spider-Man 2',
+    consola: 'PS5',
+    funciones: 'DualSense Háptico · Ray Tracing',
+    precio: '$69.99',
+    stock: 'Disponible',
+    imagen: 'https://i.pinimg.com/736x/74/c3/0d/74c30da83f6e870bf3e45e8cafe3eaf4.jpg',
+  },
+  {
+    id: 2,
+    titulo: 'Ghost of Tsushima Director’s Cut',
+    consola: 'PS5 / PS4',
+    funciones: '60 FPS · Audio 3D',
+    precio: '$49.99',
+    stock: 'Disponible',
+    imagen: 'https://i.pinimg.com/736x/b4/b4/ae/b4b4aed803b6f8859c6e2c9d39f07f5e.jpg',
+  },
+  {
+    id: 3,
+    titulo: 'Horizon Forbidden West',
+    consola: 'PS5 / PS4',
+    funciones: 'Gatillos Adaptativos · 4K',
+    precio: '$39.99',
+    stock: 'Oferta',
+    imagen: 'https://i.pinimg.com/736x/af/fa/9c/affa9c614190d88e1ed3ebda673d2568.jpg',
+  },
+  {
+    id: 4,
+    titulo: 'Ratchet & Clank: Una Dimensión Aparte',
+    consola: 'PS5',
+    funciones: 'Carga Instantánea SSD',
+    precio: '$44.99',
+    stock: 'Disponible',
+    imagen: 'https://i.pinimg.com/736x/39/46/70/394670ebffaa13c20d132b99ca574c7a.jpg',
+  },
+  {
+    id: 5,
+    titulo: 'Gran Turismo 7',
+    consola: 'PS5 / PS4',
+    funciones: 'Soporte VR2 · 120 Hz',
+    precio: '$59.99',
+    stock: 'Top PS',
+    imagen: 'https://i.pinimg.com/236x/9c/d2/3f/9cd23f10141decce1372385f21994bb5.jpg',
+  },
 ];
 
 function PlataformaPS() {
@@ -23,10 +63,11 @@ function PlataformaPS() {
         </p>
       </div>
 
-      <Table bordered hover responsive className="align-middle bg-white">
+      <Table bordered hover responsive className="align-middle bg-white shadow-sm">
         <thead className="table-primary">
           <tr>
             <th>#</th>
+            <th>Portada</th>
             <th>Título</th>
             <th>Consola</th>
             <th>Características PS</th>
@@ -39,11 +80,28 @@ function PlataformaPS() {
           {JUEGOS_PS.map((item) => (
             <tr key={item.id}>
               <td>{item.id}</td>
+              <td style={{ width: '125px' }}>
+                <img
+                  src={item.imagen}
+                  alt={item.titulo}
+                  className="shadow-sm"
+                  style={{
+                    width: '105px',
+                    height: '65px',
+                    objectFit: 'cover',
+                    borderRadius: '6px',
+                    display: 'block',
+                  }}
+                />
+              </td>
               <td><strong>{item.titulo}</strong></td>
               <td><Badge bg="dark">{item.consola}</Badge></td>
               <td className="small">{item.funciones}</td>
               <td>
-                <Badge bg={item.stock === 'Oferta' ? 'warning' : 'success'} text={item.stock === 'Oferta' ? 'dark' : 'white'}>
+                <Badge
+                  bg={item.stock === 'Oferta' ? 'warning' : 'success'}
+                  text={item.stock === 'Oferta' ? 'dark' : 'white'}
+                >
                   {item.stock}
                 </Badge>
               </td>

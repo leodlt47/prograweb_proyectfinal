@@ -12,7 +12,7 @@ const JUEGOS_PC = [
     categoria: 'Shooter Competitivo',
     ram: '16 GB RAM',
     almacenamiento: '85 GB SSD',
-    imagen: 'https://picsum.photos/320/180?random=301',
+    imagen: 'https://i.pinimg.com/736x/7f/e2/e7/7fe2e72383990b6dfcc2f41eb5e79f50.jpg',
   },
   {
     id: 2,
@@ -21,7 +21,7 @@ const JUEGOS_PC = [
     categoria: 'RPG Táctico',
     ram: '16 GB RAM',
     almacenamiento: '150 GB SSD',
-    imagen: 'https://picsum.photos/320/180?random=302',
+    imagen: 'https://i.pinimg.com/736x/b2/eb/4d/b2eb4da34c552283bd51ca559b04335e.jpg',
   },
   {
     id: 3,
@@ -30,7 +30,7 @@ const JUEGOS_PC = [
     categoria: 'Estrategia en Tiempo Real',
     ram: '16 GB RAM',
     almacenamiento: '90 GB SSD',
-    imagen: 'https://picsum.photos/320/180?random=303',
+    imagen: 'https://i.pinimg.com/736x/14/53/84/14538490b1385f4db12dd980987fb5f5.jpg',
   },
   {
     id: 4,
@@ -39,7 +39,7 @@ const JUEGOS_PC = [
     categoria: 'Sandbox / Aventura',
     ram: '4 GB RAM',
     almacenamiento: '500 MB',
-    imagen: 'https://picsum.photos/320/180?random=304',
+    imagen: 'https://i.pinimg.com/1200x/e5/ac/42/e5ac42a1d10a9639056de3be59e185be.jpg',
   },
 ];
 
